@@ -1,0 +1,128 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #23332c;
+  background: #f3f5f1;
+  font-synthesis: none;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 5vw, 3rem) 1rem;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.9rem, 5vw, 2.5rem);
+  line-height: 1.2;
+}
+
+section {
+  margin-bottom: 1rem;
+  padding: clamp(1rem, 4vw, 1.5rem);
+  background: white;
+  border: 1px solid #d5ded8;
+  border-radius: 0.75rem;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.form-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+input,
+button {
+  font: inherit;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #7d9185;
+  border-radius: 0.4rem;
+  min-width: 0;
+}
+
+input {
+  flex: 1;
+  color: inherit;
+  background: white;
+}
+
+.search-input {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+button {
+  border-color: #285d46;
+  background: #285d46;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #1d4735;
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 2px solid #285d46;
+  outline-offset: 3px;
+}
+
+input:disabled,
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+p {
+  margin: 0;
+}
+
+.error {
+  color: #a12621;
+}
+
+form .error {
+  margin-top: 0.75rem;
+}
+
+ul {
+  margin: 0;
+  padding-left: 1.3rem;
+}
+
+li {
+  padding: 0.5rem 0;
+  overflow-wrap: anywhere;
+}
+
+li + li {
+  border-top: 1px solid #e3e8e4;
+}
+
+@media (min-width: 35rem) {
+  .form-controls {
+    flex-direction: row;
+  }
+}
