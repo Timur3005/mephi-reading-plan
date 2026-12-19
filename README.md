@@ -54,3 +54,5 @@ node checks/api-smoke.mjs
 ```
 
 Эти проверки запускаются в GitHub Actions при push и pull request.
+
+[Интерфейс после обновления и повторный GET в Network → Response](docs/screenshots/app.png).
